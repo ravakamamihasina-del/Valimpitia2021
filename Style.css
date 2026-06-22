@@ -1,0 +1,12 @@
+h1{text-align: center;
+background-color: chartreuse;}
+.colonne{display: flex;
+    gap: 30px;
+    text-align: justify
+    ;}
+    .sary{display: block;
+    margin: auto;
+    padding: 0px;
+    width: 20%;
+    }
+    
